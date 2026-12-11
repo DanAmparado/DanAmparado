@@ -5,6 +5,8 @@
 
 I'm currently pursuing a degree in Multiplatform Software Development at FATEC Franca and working as a Technology Intern at SEDUC Franca, where I develop internal automation systems. I'm looking for a **junior or internship opportunity** where I can contribute to real products while growing as an engineer.
 
+🌐 **Live Portfolio:** [daniel-amparado.vercel.app](https://daniel-amparado.vercel.app/)
+
 ---
 
 ## 🛠️ Tech Stack
